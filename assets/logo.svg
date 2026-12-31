@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Feed Dragon">
+<defs>
+  <radialGradient id="bg" cx="50%" cy="42%" r="75%"><stop offset="0" stop-color="#141c33"/><stop offset="1" stop-color="#04060c"/></radialGradient>
+  <linearGradient id="skin" gradientUnits="userSpaceOnUse" x1="120" y1="130" x2="380" y2="420"><stop offset="0" stop-color="#5dffb0"/><stop offset="1" stop-color="#0c9a63"/></linearGradient>
+  <linearGradient id="jaw" gradientUnits="userSpaceOnUse" x1="230" y1="320" x2="330" y2="400"><stop offset="0" stop-color="#12a56c"/><stop offset="1" stop-color="#07724a"/></linearGradient>
+  <linearGradient id="fire" gradientUnits="userSpaceOnUse" x1="400" y1="270" x2="470" y2="100"><stop offset="0" stop-color="#ff2d00"/><stop offset=".6" stop-color="#ff8a00"/><stop offset="1" stop-color="#ffc400"/></linearGradient>
+  <linearGradient id="word" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe066"/><stop offset="1" stop-color="#ff5a1f"/></linearGradient>
+  <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="tile"><rect width="512" height="512" rx="96"/></clipPath>
+</defs>
+<g clip-path="url(#tile)">
+  <rect width="512" height="512" fill="url(#bg)" class="tilebg"/>
+  <g stroke="#38bdf8" stroke-opacity=".10" stroke-width="2">
+    <path d="M64 0V512M0 64H512"/><path d="M128 0V512M0 128H512"/><path d="M192 0V512M0 192H512"/><path d="M256 0V512M0 256H512"/><path d="M320 0V512M0 320H512"/><path d="M384 0V512M0 384H512"/><path d="M448 0V512M0 448H512"/>
+  </g>
+  <circle cx="256" cy="256" r="214" fill="none" stroke="#00e5ff" stroke-width="12" stroke-opacity=".55" filter="url(#glow)"/>
+  <!-- neck -->
+  <path d="M112 320C84 400 96 470 120 520H300C286 455 276 410 290 372Z" fill="url(#skin)"/>
+  <path d="M214 400C222 440 236 480 250 520H300C286 455 276 410 290 372Z" fill="#fff3b8" opacity=".85"/>
+  <polygon points="116.5,348.4 61.0,356.0 95.4,311.7" fill="#0b7a55"/><polygon points="91.6,299.5 38.4,282.0 88.7,257.2" fill="#0b7a55"/><polygon points="90.7,244.6 50.5,205.6 106.5,205.3" fill="#0b7a55"/><polygon points="113.9,194.9 94.9,142.2 145.3,166.5" fill="#0b7a55"/>
+  <!-- horns -->
+  <path d="M146 180C116 142 102 104 116 58C150 92 182 120 198 152Z" fill="#ffe9b0"/>
+  <path d="M204 152C194 116 200 84 224 54C242 90 252 114 252 142Z" fill="#ffd27a"/>
+  <!-- lower jaw -->
+  <ellipse cx="312" cy="356" rx="88" ry="32" fill="url(#jaw)" transform="rotate(9 240 350)"/>
+  <!-- the meal: a data file -->
+  <g transform="rotate(-14 400 340)">
+    <rect x="338" y="300" width="124" height="84" rx="8" fill="#eafaff"/>
+    <path d="M438 300h16a8 8 0 0 1 8 8v16z" fill="#9adcf2"/>
+    <g stroke="#0891b2" stroke-width="7" stroke-linecap="round"><path d="M392 348h54M392 366h36"/></g>
+  </g>
+  <!-- crumbs of data -->
+  <g fill="#00e5ff" filter="url(#soft)">
+    <rect x="452" y="392" width="14" height="14" transform="rotate(20 459 399)"/>
+    <rect x="418" y="420" width="11" height="11" transform="rotate(-15 423 425)"/>
+    <rect x="468" y="436" width="9" height="9"/>
+  </g>
+  <!-- upper fangs -->
+  <path d="M344 318l14 42 14-42zM382 312l12 34 12-34z" fill="#ffffff"/>
+  <!-- skull + snout -->
+  <circle cx="210" cy="270" r="130" fill="url(#skin)"/>
+  <ellipse cx="330" cy="276" rx="98" ry="56" fill="url(#skin)"/>
+  <ellipse cx="350" cy="244" rx="52" ry="14" fill="#b9ffd9" opacity=".35"/>
+  <!-- cheeky under-fang -->
+  <path d="M292 332l10-34 12 34z" fill="#ffffff"/>
+  <!-- blush -->
+  <ellipse cx="214" cy="316" rx="30" ry="18" fill="#ff8fb3" opacity=".9"/>
+  <!-- eye -->
+  <circle cx="262" cy="226" r="46" fill="#ffffff"/>
+  <ellipse cx="276" cy="230" rx="21" ry="28" fill="#10131f"/>
+  <circle cx="285" cy="216" r="9" fill="#ffffff"/><circle cx="268" cy="244" r="4.5" fill="#ffffff"/>
+  <path d="M208 176L312 200" stroke="#064e3b" stroke-width="18" stroke-linecap="round"/>
+  <!-- fire from the nostril -->
+  <g filter="url(#glow)" transform="rotate(-10 402 258) translate(402 258) scale(1.25) translate(-402 -258)">
+    <path d="M388 262C372 214 426 196 410 134C442 156 454 184 450 208C466 182 472 146 458 104C506 146 512 220 474 254C452 272 408 276 388 262Z" fill="url(#fire)"/>
+    <path d="M408 256C400 226 432 214 430 180C448 200 452 220 448 234C458 224 464 206 462 190C480 216 472 246 452 256C438 262 420 262 408 256Z" fill="#fff1a8"/>
+  </g>
+  <g fill="#ffb300"><circle cx="396" cy="118" r="7"/><circle cx="430" cy="78" r="5"/><circle cx="486" cy="92" r="4"/></g>
+  <ellipse cx="402" cy="258" rx="11" ry="7" fill="#052e22"/>
+</g></svg>

@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/assets/logo.png" alt="Feed Dragon" width="900"></p>
+
 # Feed Dragon
 
 A data aggregator and disseminator. Feed Dragon reads from anything and writes to anything:
